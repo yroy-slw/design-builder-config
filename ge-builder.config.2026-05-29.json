@@ -1,0 +1,3297 @@
+{
+  "version": "2026-05-29",
+  "generatedAt": "2026-05-29T16:15:43.832Z",
+  "sourceFile": "Charte graphique",
+  "sourceKey": "9a2PSbFEUUXpiT8yKLjwWf",
+  "components": {
+    "MD_Checkbox": {
+      "variants": [
+        {
+          "key": "29bbf8f3fd45f88377ffeb3973a9ab380d636cbe",
+          "name": "Selected=False, User interaction=None, Component state=Enabled, Error system=False",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "None",
+            "Component state": "Enabled",
+            "Error system": "False"
+          },
+          "count": 1291
+        },
+        {
+          "key": "652080b37effd5b2c0980dd78f7f0b64b5e5f38d",
+          "name": "Selected=True, User interaction=None, Component state=Enabled, Error system=False",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "None",
+            "Component state": "Enabled",
+            "Error system": "False"
+          },
+          "count": 16
+        },
+        {
+          "key": "7793a9ab392fecf4c90678ea06de667e1ee86f73",
+          "name": "Selected=False, User interaction=Hover, Component state=Enabled, Error system=False",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "Hover",
+            "Component state": "Enabled",
+            "Error system": "False"
+          },
+          "count": 8
+        },
+        {
+          "key": "9109945bf2babd690ce8f927a7b156eb0fde374c",
+          "name": "Selected=False, User interaction=None, Component state=Disabled, Error system=False",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "None",
+            "Component state": "Disabled",
+            "Error system": "False"
+          },
+          "count": 4
+        },
+        {
+          "key": "354fb95a357c487d5ca9c13def7aac0ec314da67",
+          "name": "Selected=True, User interaction=None, Component state=Disabled, Error system=False",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "None",
+            "Component state": "Disabled",
+            "Error system": "False"
+          },
+          "count": 3
+        },
+        {
+          "key": "6b70343117d67b57f0e6371b2227ae9438701bd2",
+          "name": "Selected=False, User interaction=None, Component state=Enabled, Error system=True",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "None",
+            "Component state": "Enabled",
+            "Error system": "True"
+          },
+          "count": 3
+        },
+        {
+          "key": "2dbdfb4e99f7d2869c1e25b2e733950b6d6e3ece",
+          "name": "Selected=Partial, User interaction=None, Component state=Enabled, Error system=False",
+          "variantProperties": {
+            "Selected": "Partial",
+            "User interaction": "None",
+            "Component state": "Enabled",
+            "Error system": "False"
+          },
+          "count": 3
+        },
+        {
+          "key": "793b7bdc4aa030165e9d6a1ee09ad0c28e5506ab",
+          "name": "Selected=True, User interaction=None, Component state=Enabled, Error system=True",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "None",
+            "Component state": "Enabled",
+            "Error system": "True"
+          },
+          "count": 2
+        },
+        {
+          "key": "a8f5cb35c8d38e1bb9a3af8e94c54909718f93c4",
+          "name": "Selected=Partial, User interaction=None, Component state=Disabled, Error system=False",
+          "variantProperties": {
+            "Selected": "Partial",
+            "User interaction": "None",
+            "Component state": "Disabled",
+            "Error system": "False"
+          },
+          "count": 2
+        },
+        {
+          "key": "15d794697990caf8a16d5b65be3c9b34b120ddb9",
+          "name": "Selected=Partial, User interaction=None, Component state=Enabled, Error system=True",
+          "variantProperties": {
+            "Selected": "Partial",
+            "User interaction": "None",
+            "Component state": "Enabled",
+            "Error system": "True"
+          },
+          "count": 2
+        },
+        {
+          "key": "adb72ee57bb1f8bdc035b1a12054124a0b153dc6",
+          "name": "Selected=True, User interaction=Hover, Component state=Enabled, Error system=False",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "Hover",
+            "Component state": "Enabled",
+            "Error system": "False"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_Divider": {
+      "variants": [
+        {
+          "key": "ff2a54b4706dfdf0007ae0c04ab4e51b4fa941b5",
+          "name": "Orientation=Horizontal",
+          "variantProperties": {
+            "Orientation": "Horizontal"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_Menu List Item": {
+      "variants": [
+        {
+          "key": "fa671665a948001f264526a7e7c3f5d7b5cbd365",
+          "name": "Style=Selection with color, User interaction=Default, Component state=Enabled, Selected=False, has Icon right=True, has Icon left=False, has Checkbox left=False, is Multiselect=False",
+          "variantProperties": {
+            "Style": "Selection with color",
+            "User interaction": "Default",
+            "Component state": "Enabled",
+            "Selected": "False",
+            "has Icon right": "True",
+            "has Icon left": "False",
+            "has Checkbox left": "False",
+            "is Multiselect": "False"
+          },
+          "count": 243
+        },
+        {
+          "key": "51d9efc87203fde74bdbf99064a6ceab8ae0736c",
+          "name": "Style=Selection with color, User interaction=Default, Component state=Enabled, Selected=False, has Icon right=False, has Icon left=False, has Checkbox left=False, is Multiselect=False",
+          "variantProperties": {
+            "Style": "Selection with color",
+            "User interaction": "Default",
+            "Component state": "Enabled",
+            "Selected": "False",
+            "has Icon right": "False",
+            "has Icon left": "False",
+            "has Checkbox left": "False",
+            "is Multiselect": "False"
+          },
+          "count": 241
+        },
+        {
+          "key": "4f5f2a018f1420f737665f9a4df0bad50fa989e9",
+          "name": "Style=Selection with check icon, User interaction=Default, Component state=Enabled, Selected=False, has Icon right=False, has Icon left=True, has Checkbox left=False, is Multiselect=False",
+          "variantProperties": {
+            "Style": "Selection with check icon",
+            "User interaction": "Default",
+            "Component state": "Enabled",
+            "Selected": "False",
+            "has Icon right": "False",
+            "has Icon left": "True",
+            "has Checkbox left": "False",
+            "is Multiselect": "False"
+          },
+          "count": 11
+        },
+        {
+          "key": "72494f5569dcf664a259388c3eff6467b8077139",
+          "name": "Style=Selection with color, User interaction=Default, Component state=Enabled, Selected=True, has Icon right=True, has Icon left=False, has Checkbox left=False, is Multiselect=False",
+          "variantProperties": {
+            "Style": "Selection with color",
+            "User interaction": "Default",
+            "Component state": "Enabled",
+            "Selected": "True",
+            "has Icon right": "True",
+            "has Icon left": "False",
+            "has Checkbox left": "False",
+            "is Multiselect": "False"
+          },
+          "count": 5
+        },
+        {
+          "key": "cb03e0aa63bdadbc1300ffcf238b13dd48761f4c",
+          "name": "Style=Selection with color, User interaction=Hover / Focus, Component state=Enabled, Selected=False, has Icon right=False, has Icon left=False, has Checkbox left=False, is Multiselect=False",
+          "variantProperties": {
+            "Style": "Selection with color",
+            "User interaction": "Hover / Focus",
+            "Component state": "Enabled",
+            "Selected": "False",
+            "has Icon right": "False",
+            "has Icon left": "False",
+            "has Checkbox left": "False",
+            "is Multiselect": "False"
+          },
+          "count": 4
+        },
+        {
+          "key": "9496825d10f223b53f2548929fa45deb81dfbee8",
+          "name": "Style=Selection with check icon, User interaction=Default, Component state=Enabled, Selected=True, has Icon right=False, has Icon left=True, has Checkbox left=False, is Multiselect=False",
+          "variantProperties": {
+            "Style": "Selection with check icon",
+            "User interaction": "Default",
+            "Component state": "Enabled",
+            "Selected": "True",
+            "has Icon right": "False",
+            "has Icon left": "True",
+            "has Checkbox left": "False",
+            "is Multiselect": "False"
+          },
+          "count": 4
+        },
+        {
+          "key": "5c8094e581b2289a5ea8e8c11234ffdc6f7dbf01",
+          "name": "Style=Selection with color, User interaction=Default, Component state=Enabled, Selected=True, has Icon right=False, has Icon left=False, has Checkbox left=False, is Multiselect=False",
+          "variantProperties": {
+            "Style": "Selection with color",
+            "User interaction": "Default",
+            "Component state": "Enabled",
+            "Selected": "True",
+            "has Icon right": "False",
+            "has Icon left": "False",
+            "has Checkbox left": "False",
+            "is Multiselect": "False"
+          },
+          "count": 4
+        },
+        {
+          "key": "113295db8fa8a0f7464747a0148a34a67b8dcaf7",
+          "name": "Style=Selection with checkbox, User interaction=Default, Component state=Enabled, Selected=False, has Icon right=False, has Icon left=False, has Checkbox left=True, is Multiselect=True",
+          "variantProperties": {
+            "Style": "Selection with checkbox",
+            "User interaction": "Default",
+            "Component state": "Enabled",
+            "Selected": "False",
+            "has Icon right": "False",
+            "has Icon left": "False",
+            "has Checkbox left": "True",
+            "is Multiselect": "True"
+          },
+          "count": 1
+        },
+        {
+          "key": "cb6ea2d96313ab92d9628f972addb3ea9fab6d28",
+          "name": "Style=Selection with color, User interaction=Default, Component state=Disabled, Selected=False, has Icon right=False, has Icon left=False, has Checkbox left=False, is Multiselect=False",
+          "variantProperties": {
+            "Style": "Selection with color",
+            "User interaction": "Default",
+            "Component state": "Disabled",
+            "Selected": "False",
+            "has Icon right": "False",
+            "has Icon left": "False",
+            "has Checkbox left": "False",
+            "is Multiselect": "False"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_Table Cell": {
+      "variants": [
+        {
+          "key": "855125b6e6afd4c1589f54d3143ca3acdff34387",
+          "name": "Selected=NA, Display=1 icon, Size=Normal",
+          "variantProperties": {
+            "Selected": "NA",
+            "Display": "1 icon",
+            "Size": "Normal"
+          },
+          "count": 296
+        },
+        {
+          "key": "b561335bddbccc632890656497bdb056a590fe3a",
+          "name": "Selected=NA, Display=1 icon, Size=Small",
+          "variantProperties": {
+            "Selected": "NA",
+            "Display": "1 icon",
+            "Size": "Small"
+          },
+          "count": 148
+        },
+        {
+          "key": "cc65a1a78813cd02fce617080dceeea8b1cf32e1",
+          "name": "Selected=NA, Display=Checkbox, Size=Normal",
+          "variantProperties": {
+            "Selected": "NA",
+            "Display": "Checkbox",
+            "Size": "Normal"
+          },
+          "count": 12
+        },
+        {
+          "key": "d3f66637e912cd758fa0440d5e6aaef6033657d2",
+          "name": "Selected=False, Display=Checkbox, Size=Small",
+          "variantProperties": {
+            "Selected": "False",
+            "Display": "Checkbox",
+            "Size": "Small"
+          },
+          "count": 6
+        },
+        {
+          "key": "d37cf21d78d43a7d47b818d18e8c61223617c079",
+          "name": "Selected=True, Display=Checkbox, Size=Normal",
+          "variantProperties": {
+            "Selected": "True",
+            "Display": "Checkbox",
+            "Size": "Normal"
+          },
+          "count": 4
+        },
+        {
+          "key": "8a963bb1e11e4dd642bccba212b37fbd1539cc0c",
+          "name": "Selected=True, Display=Checkbox, Size=Small",
+          "variantProperties": {
+            "Selected": "True",
+            "Display": "Checkbox",
+            "Size": "Small"
+          },
+          "count": 2
+        }
+      ]
+    },
+    "GE_Step": {
+      "variants": [
+        {
+          "key": "d9ae0245ba673199d7ead302b80224d1e7770c5e",
+          "name": "Device=Desktop, Orientation=FullVertical, Component state=To do, is First step=false, is Last step=false, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Orientation": "FullVertical",
+            "Component state": "To do",
+            "is First step": "false",
+            "is Last step": "false",
+            "has Content in current step": "false"
+          },
+          "count": 73
+        },
+        {
+          "key": "6bbed9d6cad4119099b0e7e781c5393f8d57529c",
+          "name": "Device=Tablet, Orientation=Vertical, Component state=To do, is First step=false, is Last step=false, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Tablet",
+            "Orientation": "Vertical",
+            "Component state": "To do",
+            "is First step": "false",
+            "is Last step": "false",
+            "has Content in current step": "false"
+          },
+          "count": 37
+        },
+        {
+          "key": "d41580435f4dcdb391cc23de1fec133df73bac63",
+          "name": "Device=Mobile, Orientation=Vertical, Component state=To do, is First step=false, is Last step=false, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Mobile",
+            "Orientation": "Vertical",
+            "Component state": "To do",
+            "is First step": "false",
+            "is Last step": "false",
+            "has Content in current step": "false"
+          },
+          "count": 37
+        },
+        {
+          "key": "ba34baae376476b19aba9caf6188b8c24b100070",
+          "name": "Device=Desktop, Orientation=FullVertical, Component state=To do, is First step=false, is Last step=true, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Orientation": "FullVertical",
+            "Component state": "To do",
+            "is First step": "false",
+            "is Last step": "true",
+            "has Content in current step": "false"
+          },
+          "count": 19
+        },
+        {
+          "key": "6021112a49d40a4de80f8ccc0b96fcbec15ff469",
+          "name": "Device=Tablet, Orientation=Vertical, Component state=In pending, is First step=true, is Last step=false, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Tablet",
+            "Orientation": "Vertical",
+            "Component state": "In pending",
+            "is First step": "true",
+            "is Last step": "false",
+            "has Content in current step": "false"
+          },
+          "count": 11
+        },
+        {
+          "key": "91ef15e6b0fbcb03c01acf709fb5eef5c1e3a9ac",
+          "name": "Device=Mobile, Orientation=Vertical, Component state=In pending, is First step=true, is Last step=false, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Mobile",
+            "Orientation": "Vertical",
+            "Component state": "In pending",
+            "is First step": "true",
+            "is Last step": "false",
+            "has Content in current step": "false"
+          },
+          "count": 11
+        },
+        {
+          "key": "20b79feab09235b4cc0e9bfae295266cfa5cc7bb",
+          "name": "Device=Desktop, Orientation=Vertical, Component state=To do, is First step=false, is Last step=false, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Orientation": "Vertical",
+            "Component state": "To do",
+            "is First step": "false",
+            "is Last step": "false",
+            "has Content in current step": "false"
+          },
+          "count": 11
+        },
+        {
+          "key": "725b97aa266f7411251f48786aeed49495c2ffc5",
+          "name": "Device=Tablet, Orientation=Vertical, Component state=To do, is First step=false, is Last step=true, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Tablet",
+            "Orientation": "Vertical",
+            "Component state": "To do",
+            "is First step": "false",
+            "is Last step": "true",
+            "has Content in current step": "false"
+          },
+          "count": 10
+        },
+        {
+          "key": "6652b0160223752f5bede7637a4ad7313f7e544f",
+          "name": "Device=Mobile, Orientation=Vertical, Component state=To do, is First step=false, is Last step=true, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Mobile",
+            "Orientation": "Vertical",
+            "Component state": "To do",
+            "is First step": "false",
+            "is Last step": "true",
+            "has Content in current step": "false"
+          },
+          "count": 10
+        },
+        {
+          "key": "19d490ce0c92273d2e51b7703ed503c0d452ed2a",
+          "name": "Device=Desktop, Orientation=Horizontal, Component state=To do, is First step=false, is Last step=false, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Orientation": "Horizontal",
+            "Component state": "To do",
+            "is First step": "false",
+            "is Last step": "false",
+            "has Content in current step": "false"
+          },
+          "count": 10
+        },
+        {
+          "key": "e4193dafb517b1a546b23d27f92488fa5406c8b9",
+          "name": "Device=Desktop, Orientation=FullVertical, Component state=In pending, is First step=true, is Last step=false, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Orientation": "FullVertical",
+            "Component state": "In pending",
+            "is First step": "true",
+            "is Last step": "false",
+            "has Content in current step": "false"
+          },
+          "count": 10
+        },
+        {
+          "key": "c695c3884f13e5942cbbfeb6ea34f0e276bfb498",
+          "name": "Device=Desktop, Orientation=FullVertical with content, Component state=In pending, is First step=true, is Last step=false, has Content in current step=true",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Orientation": "FullVertical with content",
+            "Component state": "In pending",
+            "is First step": "true",
+            "is Last step": "false",
+            "has Content in current step": "true"
+          },
+          "count": 9
+        },
+        {
+          "key": "e5c026e3359df173131b8eaac48e51a3a2d99fdb",
+          "name": "Device=Desktop, Orientation=Vertical, Component state=In pending, is First step=true, is Last step=false, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Orientation": "Vertical",
+            "Component state": "In pending",
+            "is First step": "true",
+            "is Last step": "false",
+            "has Content in current step": "false"
+          },
+          "count": 7
+        },
+        {
+          "key": "0bf8efee9390db59e33f15b19d436e4801632aa3",
+          "name": "Device=Desktop, Orientation=Vertical, Component state=To do, is First step=false, is Last step=true, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Orientation": "Vertical",
+            "Component state": "To do",
+            "is First step": "false",
+            "is Last step": "true",
+            "has Content in current step": "false"
+          },
+          "count": 6
+        },
+        {
+          "key": "049a3a9a18bf451dea277edafcb14dc1fba2a7b1",
+          "name": "Device=Desktop, Orientation=Horizontal, Component state=In pending, is First step=true, is Last step=false, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Orientation": "Horizontal",
+            "Component state": "In pending",
+            "is First step": "true",
+            "is Last step": "false",
+            "has Content in current step": "false"
+          },
+          "count": 6
+        },
+        {
+          "key": "9a2728e061ba6394a77aa39cdfd63c805320d32f",
+          "name": "Device=Desktop, Orientation=Horizontal, Component state=To do, is First step=false, is Last step=true, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Orientation": "Horizontal",
+            "Component state": "To do",
+            "is First step": "false",
+            "is Last step": "true",
+            "has Content in current step": "false"
+          },
+          "count": 6
+        },
+        {
+          "key": "6ba1ef9132ac402cf1c4a3c72e13c47aa471a189",
+          "name": "Device=Desktop, Orientation=Horizontal, Component state=In pending, is First step=false, is Last step=true, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Orientation": "Horizontal",
+            "Component state": "In pending",
+            "is First step": "false",
+            "is Last step": "true",
+            "has Content in current step": "false"
+          },
+          "count": 1
+        },
+        {
+          "key": "4cd310f40e3a31c0639dae44ca10f942dc611cc7",
+          "name": "Device=Desktop, Orientation=FullVertical, Component state=In pending, is First step=false, is Last step=true, has Content in current step=false",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Orientation": "FullVertical",
+            "Component state": "In pending",
+            "is First step": "false",
+            "is Last step": "true",
+            "has Content in current step": "false"
+          },
+          "count": 1
+        },
+        {
+          "key": "157aa4dc1ca00fdd230f693fdbee7b25a3f7d80d",
+          "name": "Device=Desktop, Orientation=FullVertical with content, Component state=In pending, is First step=false, is Last step=true, has Content in current step=true",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Orientation": "FullVertical with content",
+            "Component state": "In pending",
+            "is First step": "false",
+            "is Last step": "true",
+            "has Content in current step": "true"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_Link": {
+      "variants": [
+        {
+          "key": "3ac115bfa0691755a8e97f162b3bf8a86cbcb406",
+          "name": "State=Standard, Type=Bold",
+          "variantProperties": {
+            "State": "Standard",
+            "Type": "Bold"
+          },
+          "count": 10
+        }
+      ]
+    },
+    "MD_Text Button": {
+      "variants": [
+        {
+          "key": "ce60e6fad81fb26e2704dcf48477ccd2c2bea3e4",
+          "name": "User interaction=None, Component state=Enabled",
+          "variantProperties": {
+            "User interaction": "None",
+            "Component state": "Enabled"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_Outlined Button": {
+      "variants": [
+        {
+          "key": "350685c6def180f9152b0627055a1db1efb1c34d",
+          "name": "State=Normal, Size=Default",
+          "variantProperties": {
+            "State": "Normal",
+            "Size": "Default"
+          },
+          "count": 2
+        }
+      ]
+    },
+    "MD_Badges": {
+      "variants": [
+        {
+          "key": "df7adbe140e9aed50da3c858b5ed52b9c0ae5ebe",
+          "name": "Size=Small",
+          "variantProperties": {
+            "Size": "Small"
+          },
+          "count": 5
+        }
+      ]
+    },
+    "MD_Building Blocks / Nav item": {
+      "variants": [
+        {
+          "key": "cdb8a68e099d5e59d23658ec4be8e72860f95417",
+          "name": "Display=With icon, Selected=False, User interaction=Out, Level=1",
+          "variantProperties": {
+            "Display": "With icon",
+            "Selected": "False",
+            "User interaction": "Out",
+            "Level": "1"
+          },
+          "count": 150
+        },
+        {
+          "key": "365438229ab0dcb235dcde64cb013031483a16cb",
+          "name": "Display=Standard, Selected=False, User interaction=Out, Level=1",
+          "variantProperties": {
+            "Display": "Standard",
+            "Selected": "False",
+            "User interaction": "Out",
+            "Level": "1"
+          },
+          "count": 30
+        },
+        {
+          "key": "eef21286807826c0f70a1cea1a301f2b1b9c0bd4",
+          "name": "Display=With icon, Selected=True, User interaction=Out, Level=1",
+          "variantProperties": {
+            "Display": "With icon",
+            "Selected": "True",
+            "User interaction": "Out",
+            "Level": "1"
+          },
+          "count": 27
+        },
+        {
+          "key": "10e331355c1664c04b71fd187726f61da183aab7",
+          "name": "Display=Section header, Selected=False, User interaction=Out, Level=1",
+          "variantProperties": {
+            "Display": "Section header",
+            "Selected": "False",
+            "User interaction": "Out",
+            "Level": "1"
+          },
+          "count": 4
+        }
+      ]
+    },
+    "GE_Data display": {
+      "variants": [
+        {
+          "key": "2b0774a1853fa72630856025f3c31778ae91a5b6",
+          "name": "GE_Data display",
+          "variantProperties": {},
+          "count": 208
+        }
+      ]
+    },
+    "MD_Filled Button": {
+      "variants": [
+        {
+          "key": "37603c9e48e8a4c4e96dbe69b430d77493fdece9",
+          "name": "User interaction=None, Component state=Enabled, Size=Small (Default), Display=Round",
+          "variantProperties": {
+            "User interaction": "None",
+            "Component state": "Enabled",
+            "Size": "Small (Default)",
+            "Display": "Round"
+          },
+          "count": 2
+        }
+      ]
+    },
+    "MD_Icon Button": {
+      "variants": [
+        {
+          "key": "2c4b943d62a638727fa3ccecec7a564218f7e936",
+          "name": "Style=Filled, Fill=true, State=Normal, Stepper=false",
+          "variantProperties": {
+            "Style": "Filled",
+            "Fill": "true",
+            "State": "Normal",
+            "Stepper": "false"
+          },
+          "count": 3
+        }
+      ]
+    },
+    "MD_TextField": {
+      "variants": [
+        {
+          "key": "cedd0304f2ffd8c16206cc52ae8e2bff040d93c0",
+          "name": "User interaction=None, Component state=Disabled empty, Error system=False, is Multiline=False",
+          "variantProperties": {
+            "User interaction": "None",
+            "Component state": "Disabled empty",
+            "Error system": "False",
+            "is Multiline": "False"
+          },
+          "count": 49
+        },
+        {
+          "key": "ca5627e219afe3df56ba02464d4c216c140f1fd9",
+          "name": "User interaction=None, Component state=Enabled empty, Error system=False, is Multiline=False",
+          "variantProperties": {
+            "User interaction": "None",
+            "Component state": "Enabled empty",
+            "Error system": "False",
+            "is Multiline": "False"
+          },
+          "count": 47
+        },
+        {
+          "key": "d0bad2f8a5aac8415eceba0dcd7ba23b48319dc8",
+          "name": "User interaction=None, Component state=Enabled filled, Error system=False, is Multiline=False",
+          "variantProperties": {
+            "User interaction": "None",
+            "Component state": "Enabled filled",
+            "Error system": "False",
+            "is Multiline": "False"
+          },
+          "count": 15
+        },
+        {
+          "key": "8b54f58f09be0ddd4df546148f8ebfc9500a7b66",
+          "name": "User interaction=None, Component state=Disabled filled, Error system=False, is Multiline=False",
+          "variantProperties": {
+            "User interaction": "None",
+            "Component state": "Disabled filled",
+            "Error system": "False",
+            "is Multiline": "False"
+          },
+          "count": 15
+        },
+        {
+          "key": "ffd13b37ba5c32d837b6ab791ce7d194a136294c",
+          "name": "User interaction=on Change, Component state=Enabled filled, Error system=False, is Multiline=False",
+          "variantProperties": {
+            "User interaction": "on Change",
+            "Component state": "Enabled filled",
+            "Error system": "False",
+            "is Multiline": "False"
+          },
+          "count": 10
+        },
+        {
+          "key": "26e9d922f3cd9cc0d1bc9f26ffd50e97cbcf12ed",
+          "name": "User interaction=on Change, Component state=Enabled empty, Error system=False, is Multiline=False",
+          "variantProperties": {
+            "User interaction": "on Change",
+            "Component state": "Enabled empty",
+            "Error system": "False",
+            "is Multiline": "False"
+          },
+          "count": 10
+        },
+        {
+          "key": "6771e915a9e80891f92a7e0d770b22ddace920ef",
+          "name": "User interaction=None, Component state=Enabled empty, Error system=True, is Multiline=False",
+          "variantProperties": {
+            "User interaction": "None",
+            "Component state": "Enabled empty",
+            "Error system": "True",
+            "is Multiline": "False"
+          },
+          "count": 10
+        },
+        {
+          "key": "655f71e1ad2140c44f17d92f277ad18ee77434b5",
+          "name": "User interaction=None, Component state=Enabled filled, Error system=True, is Multiline=False",
+          "variantProperties": {
+            "User interaction": "None",
+            "Component state": "Enabled filled",
+            "Error system": "True",
+            "is Multiline": "False"
+          },
+          "count": 10
+        },
+        {
+          "key": "46d70eea18779ca73bb703e5c890e4b3875110ac",
+          "name": "User interaction=Focus, Component state=Enabled empty, Error system=False, is Multiline=False",
+          "variantProperties": {
+            "User interaction": "Focus",
+            "Component state": "Enabled empty",
+            "Error system": "False",
+            "is Multiline": "False"
+          },
+          "count": 7
+        },
+        {
+          "key": "3f30298a1417ce9b69d5366fb7067075b797714b",
+          "name": "User interaction=Focus, Component state=Enabled filled, Error system=False, is Multiline=False",
+          "variantProperties": {
+            "User interaction": "Focus",
+            "Component state": "Enabled filled",
+            "Error system": "False",
+            "is Multiline": "False"
+          },
+          "count": 5
+        },
+        {
+          "key": "738097946f33e55be7f7fe979af3d55220875f53",
+          "name": "User interaction=Focus, Component state=Enabled empty, Error system=True, is Multiline=False",
+          "variantProperties": {
+            "User interaction": "Focus",
+            "Component state": "Enabled empty",
+            "Error system": "True",
+            "is Multiline": "False"
+          },
+          "count": 2
+        },
+        {
+          "key": "e143b39c9ecfd76d01fc6c4951a44c65928143d1",
+          "name": "User interaction=Focus, Component state=Enabled filled, Error system=True, is Multiline=False",
+          "variantProperties": {
+            "User interaction": "Focus",
+            "Component state": "Enabled filled",
+            "Error system": "True",
+            "is Multiline": "False"
+          },
+          "count": 2
+        },
+        {
+          "key": "9e17d5d0ee157b23d2d79cb7c1140effef80b2ce",
+          "name": "User interaction=None, Component state=Enabled empty, Error system=False, is Multiline=True",
+          "variantProperties": {
+            "User interaction": "None",
+            "Component state": "Enabled empty",
+            "Error system": "False",
+            "is Multiline": "True"
+          },
+          "count": 1
+        },
+        {
+          "key": "eb276c8ef19f7408f9b904ffc125fd9d6d17b558",
+          "name": "User interaction=None, Component state=Enabled filled, Error system=False, is Multiline=True",
+          "variantProperties": {
+            "User interaction": "None",
+            "Component state": "Enabled filled",
+            "Error system": "False",
+            "is Multiline": "True"
+          },
+          "count": 1
+        },
+        {
+          "key": "64b0215569972852fd74ae0b82e930f4d4935e29",
+          "name": "User interaction=on Change, Component state=Enabled empty, Error system=False, is Multiline=True",
+          "variantProperties": {
+            "User interaction": "on Change",
+            "Component state": "Enabled empty",
+            "Error system": "False",
+            "is Multiline": "True"
+          },
+          "count": 1
+        },
+        {
+          "key": "660686a31f81c9b8bbe1f86d31e5882a405fb5d6",
+          "name": "User interaction=on Change, Component state=Enabled filled, Error system=False, is Multiline=True",
+          "variantProperties": {
+            "User interaction": "on Change",
+            "Component state": "Enabled filled",
+            "Error system": "False",
+            "is Multiline": "True"
+          },
+          "count": 1
+        },
+        {
+          "key": "b718637a32f228eacaa81dfb6920ad8c04ed93af",
+          "name": "User interaction=None, Component state=Enabled empty, Error system=True, is Multiline=True",
+          "variantProperties": {
+            "User interaction": "None",
+            "Component state": "Enabled empty",
+            "Error system": "True",
+            "is Multiline": "True"
+          },
+          "count": 1
+        },
+        {
+          "key": "d7b07694263ade9280cf44a759c7fd0409f70639",
+          "name": "User interaction=None, Component state=Enabled filled, Error system=True, is Multiline=True",
+          "variantProperties": {
+            "User interaction": "None",
+            "Component state": "Enabled filled",
+            "Error system": "True",
+            "is Multiline": "True"
+          },
+          "count": 1
+        },
+        {
+          "key": "303e77054f91deb1ecae00921016810d6bf2e2dd",
+          "name": "User interaction=None, Component state=Disabled empty, Error system=False, is Multiline=True",
+          "variantProperties": {
+            "User interaction": "None",
+            "Component state": "Disabled empty",
+            "Error system": "False",
+            "is Multiline": "True"
+          },
+          "count": 1
+        },
+        {
+          "key": "e6704ac7a7d4c03b750b423918a35782fba79692",
+          "name": "User interaction=None, Component state=Disabled filled, Error system=False, is Multiline=True",
+          "variantProperties": {
+            "User interaction": "None",
+            "Component state": "Disabled filled",
+            "Error system": "False",
+            "is Multiline": "True"
+          },
+          "count": 1
+        },
+        {
+          "key": "52232f228d2af306a3d7fa776750b27a5ccbef47",
+          "name": "User interaction=on Change, Component state=Enabled empty, Error system=True, is Multiline=False",
+          "variantProperties": {
+            "User interaction": "on Change",
+            "Component state": "Enabled empty",
+            "Error system": "True",
+            "is Multiline": "False"
+          },
+          "count": 1
+        },
+        {
+          "key": "ce7a9dd878b3737b58992c891139ade13888da2a",
+          "name": "User interaction=on Change, Component state=Enabled filled, Error system=True, is Multiline=False",
+          "variantProperties": {
+            "User interaction": "on Change",
+            "Component state": "Enabled filled",
+            "Error system": "True",
+            "is Multiline": "False"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_Header action": {
+      "variants": [
+        {
+          "key": "5d590490dc56a9fe06ef742f9a21ec4a5a48f071",
+          "name": "User interaction=Default, Device=Desktop",
+          "variantProperties": {
+            "User interaction": "Default",
+            "Device": "Desktop"
+          },
+          "count": 3
+        }
+      ]
+    },
+    "MD_state-layer_List item": {
+      "variants": [
+        {
+          "key": "25778d8aa202d5cf6878b816b2ee12b9b10a01f3",
+          "name": "User interaction=None",
+          "variantProperties": {
+            "User interaction": "None"
+          },
+          "count": 90
+        },
+        {
+          "key": "2978a63a6b2b0268239b5db72b4ee8e0a1326796",
+          "name": "User interaction=Hover",
+          "variantProperties": {
+            "User interaction": "Hover"
+          },
+          "count": 5
+        },
+        {
+          "key": "c62a2b5884e12453601bab051d85a62a0fe73029",
+          "name": "User interaction=Pressed",
+          "variantProperties": {
+            "User interaction": "Pressed"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_notified_icon": {
+      "variants": [
+        {
+          "key": "313e7b3147f574cc6f0705befdf26dcaa6ab4ae5",
+          "name": "Size notification=small, Size icon=Small",
+          "variantProperties": {
+            "Size notification": "small",
+            "Size icon": "Small"
+          },
+          "count": 96
+        }
+      ]
+    },
+    "MD_Chips": {
+      "variants": [
+        {
+          "key": "9516b0891ca78316713bc44b9c282c7192dcabff",
+          "name": "Size=Normal, Version=Normal, Style=Filled, State=Default",
+          "variantProperties": {
+            "Size": "Normal",
+            "Version": "Normal",
+            "Style": "Filled",
+            "State": "Default"
+          },
+          "count": 5
+        }
+      ]
+    },
+    "MD_Building Blocks/Nav item small": {
+      "variants": [
+        {
+          "key": "84cf12a7714b99b10a860aecfff2270622e64faa",
+          "name": "Selected=False, User interaction=Out, has Label=False, Badge display=None",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "Out",
+            "has Label": "False",
+            "Badge display": "None"
+          },
+          "count": 79
+        },
+        {
+          "key": "03f1d7c381efb9a1cadff0d2350db09a5eb49423",
+          "name": "Selected=True, User interaction=Out, has Label=False, Badge display=None",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "Out",
+            "has Label": "False",
+            "Badge display": "None"
+          },
+          "count": 10
+        }
+      ]
+    },
+    "GE_Tree level": {
+      "variants": [
+        {
+          "key": "ae7dd3a7107fd4d533426b6e5c9d8df3bbc50fb8",
+          "name": "Display=Root",
+          "variantProperties": {
+            "Display": "Root"
+          },
+          "count": 44
+        },
+        {
+          "key": "37ff25e707329258c70f4ccf662d790c519f422e",
+          "name": "Display=Level1",
+          "variantProperties": {
+            "Display": "Level1"
+          },
+          "count": 33
+        },
+        {
+          "key": "21cda47d00ebc12cbbc945e6826fb37d5cf4361a",
+          "name": "Display=Level2",
+          "variantProperties": {
+            "Display": "Level2"
+          },
+          "count": 11
+        }
+      ]
+    },
+    "MD_List item": {
+      "variants": [
+        {
+          "key": "848559d92b160753bff0708a3ba3f6437034fe83",
+          "name": "Device=Desktop, Display=Icon + action, Style=White",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Display": "Icon + action",
+            "Style": "White"
+          },
+          "count": 42
+        },
+        {
+          "key": "629bd6014f272c0ac60a89daf195f3073baff88c",
+          "name": "Device=Desktop, Display=Icon + action, Style=Blue",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Display": "Icon + action",
+            "Style": "Blue"
+          },
+          "count": 25
+        },
+        {
+          "key": "16797965c4e9cdcb30c57820fe43eac034c50f5e",
+          "name": "Device=Desktop, Display=Image + action, Style=White",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Display": "Image + action",
+            "Style": "White"
+          },
+          "count": 13
+        },
+        {
+          "key": "71788a31e8360e0fea4f0f9f7a8f6bf16e719b67",
+          "name": "Device=Mobile, Display=Icon + action, Style=Blue",
+          "variantProperties": {
+            "Device": "Mobile",
+            "Display": "Icon + action",
+            "Style": "Blue"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_Cascadeselect-input/Default/False/False/False/False/Normal": {
+      "variants": [
+        {
+          "key": "97bf6c7805fcd96a9fe06b191c143b705e949d11",
+          "name": "MD_Cascadeselect-input/Default/False/False/False/False/Normal",
+          "variantProperties": {},
+          "count": 2
+        }
+      ]
+    },
+    "GE_Breadcrumb atom": {
+      "variants": [
+        {
+          "key": "bc2b4931298889fe1d60f4cbfae3d8a9d2b947c0",
+          "name": "User interaction=Out, Display=Default",
+          "variantProperties": {
+            "User interaction": "Out",
+            "Display": "Default"
+          },
+          "count": 61
+        },
+        {
+          "key": "4b2928f41fdaa38038c6c11f1be893ad54bcefd0",
+          "name": "User interaction=Out, Display=Dernier noeud",
+          "variantProperties": {
+            "User interaction": "Out",
+            "Display": "Dernier noeud"
+          },
+          "count": 16
+        },
+        {
+          "key": "93681382940f2b2670c08b1a264d7334d465ef1b",
+          "name": "User interaction=Hover, Display=Default",
+          "variantProperties": {
+            "User interaction": "Hover",
+            "Display": "Default"
+          },
+          "count": 3
+        }
+      ]
+    },
+    "MD_Outlined Button/Normal": {
+      "variants": [
+        {
+          "key": "cb744b428facaf0fccd5a79916c46b7816f1cf2c",
+          "name": "MD_Outlined Button/Normal",
+          "variantProperties": {},
+          "count": 69
+        }
+      ]
+    },
+    "GE_Typescale": {
+      "variants": [
+        {
+          "key": "002a25885c9a9a1974284350acd795c9e18cffdc",
+          "name": "Semantic tag=H1, Style=Headline Large, Recommended for=Desktop",
+          "variantProperties": {
+            "Semantic tag": "H1",
+            "Style": "Headline Large",
+            "Recommended for": "Desktop"
+          },
+          "count": 19
+        },
+        {
+          "key": "5e193c281ad9439c6ce94ec11e3ee938c83ef339",
+          "name": "Semantic tag=H3, Style=Headline Small, Recommended for=Desktop",
+          "variantProperties": {
+            "Semantic tag": "H3",
+            "Style": "Headline Small",
+            "Recommended for": "Desktop"
+          },
+          "count": 14
+        },
+        {
+          "key": "310a4ca630d27603ae182ce3bfdbd8a0696a407e",
+          "name": "Semantic tag=H1, Style=Headline Medium, Recommended for=Mobile",
+          "variantProperties": {
+            "Semantic tag": "H1",
+            "Style": "Headline Medium",
+            "Recommended for": "Mobile"
+          },
+          "count": 10
+        },
+        {
+          "key": "f5018a4739010737531e650fe97f97e2a3466f79",
+          "name": "Semantic tag=H2, Style=Headline Medium, Recommended for=Desktop",
+          "variantProperties": {
+            "Semantic tag": "H2",
+            "Style": "Headline Medium",
+            "Recommended for": "Desktop"
+          },
+          "count": 10
+        },
+        {
+          "key": "f8c10b4d784f832883c5e7d7f23075373e1f8f84",
+          "name": "Semantic tag=H2, Style=Headline Small, Recommended for=Mobile",
+          "variantProperties": {
+            "Semantic tag": "H2",
+            "Style": "Headline Small",
+            "Recommended for": "Mobile"
+          },
+          "count": 5
+        },
+        {
+          "key": "904c1a5c1a175aa4181fbaad89d2ef82658d5991",
+          "name": "Semantic tag=H3, Style=Title Large, Recommended for=Mobile",
+          "variantProperties": {
+            "Semantic tag": "H3",
+            "Style": "Title Large",
+            "Recommended for": "Mobile"
+          },
+          "count": 1
+        },
+        {
+          "key": "fe4bf9530f9b46ed1eeefd8a4aa507e37084f365",
+          "name": "Semantic tag=H4, Style=Title Large, Recommended for=Desktop",
+          "variantProperties": {
+            "Semantic tag": "H4",
+            "Style": "Title Large",
+            "Recommended for": "Desktop"
+          },
+          "count": 1
+        },
+        {
+          "key": "ba49c86c43da814d4f8e00d301568fbc58d1fb74",
+          "name": "Semantic tag=H5, Style=Title Medium, Recommended for=Desktop",
+          "variantProperties": {
+            "Semantic tag": "H5",
+            "Style": "Title Medium",
+            "Recommended for": "Desktop"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_Tree item unexpandable": {
+      "variants": [
+        {
+          "key": "efe5c054dc76eabec8f9c5f9365a1bedec9e6543",
+          "name": "Device=Default, Style=Default",
+          "variantProperties": {
+            "Device": "Default",
+            "Style": "Default"
+          },
+          "count": 31
+        },
+        {
+          "key": "1a01f133adf5415f6b0aef37c74c9a2fb0aaaea6",
+          "name": "Device=Mobile, Style=Default",
+          "variantProperties": {
+            "Device": "Mobile",
+            "Style": "Default"
+          },
+          "count": 16
+        }
+      ]
+    },
+    "GE_scrollbar": {
+      "variants": [
+        {
+          "key": "b62da5c0b18b9302701fe9998ce6e0f07dd0ee3f",
+          "name": "Orientation=Vertical, Display=Top",
+          "variantProperties": {
+            "Orientation": "Vertical",
+            "Display": "Top"
+          },
+          "count": 43
+        },
+        {
+          "key": "61e499dd878a438198b9a892e0ee1c8ffdb90e86",
+          "name": "Orientation=Vertical, Display=Bottom",
+          "variantProperties": {
+            "Orientation": "Vertical",
+            "Display": "Bottom"
+          },
+          "count": 2
+        },
+        {
+          "key": "90029410727e9f03a33f07b9a0b729c3b6165f6c",
+          "name": "Orientation=Vertical, Display=Middle",
+          "variantProperties": {
+            "Orientation": "Vertical",
+            "Display": "Middle"
+          },
+          "count": 2
+        }
+      ]
+    },
+    "MD_Card_background": {
+      "variants": [
+        {
+          "key": "e41ddf5b6e3cd25912ddf6291ae6f319eca4bcd9",
+          "name": "Style=Shadow, Surface color=Surface, State=Enabled",
+          "variantProperties": {
+            "Style": "Shadow",
+            "Surface color": "Surface",
+            "State": "Enabled"
+          },
+          "count": 20
+        },
+        {
+          "key": "c3037bb28faed40e4560fa9f7f0a7e45bd23d681",
+          "name": "Style=Default, Surface color=Surface, State=Enabled",
+          "variantProperties": {
+            "Style": "Default",
+            "Surface color": "Surface",
+            "State": "Enabled"
+          },
+          "count": 9
+        },
+        {
+          "key": "2bcf37a9c4c20c6386345f3e901df1d7bc566215",
+          "name": "Style=Shadow, Surface color=Low, State=Enabled",
+          "variantProperties": {
+            "Style": "Shadow",
+            "Surface color": "Low",
+            "State": "Enabled"
+          },
+          "count": 5
+        },
+        {
+          "key": "4778ff73bc6e5caf20e6293f1f36cc135a4f0c42",
+          "name": "Style=Shadow, Surface color=Highest, State=Enabled",
+          "variantProperties": {
+            "Style": "Shadow",
+            "Surface color": "Highest",
+            "State": "Enabled"
+          },
+          "count": 5
+        },
+        {
+          "key": "528a5c7b0a0ac62fcaf009561d1c0b1c2698924b",
+          "name": "Style=Outline, Surface color=Surface, State=Enabled",
+          "variantProperties": {
+            "Style": "Outline",
+            "Surface color": "Surface",
+            "State": "Enabled"
+          },
+          "count": 4
+        },
+        {
+          "key": "6fb19332b2879cd1dcbab4609c15649291cdb977",
+          "name": "Style=Default, Surface color=Surface, State=Hovered",
+          "variantProperties": {
+            "Style": "Default",
+            "Surface color": "Surface",
+            "State": "Hovered"
+          },
+          "count": 2
+        },
+        {
+          "key": "022ef023d6aea9a7b48cf3fb2dc3e9569e575c51",
+          "name": "Style=Shadow, Surface color=Surface, State=Hovered",
+          "variantProperties": {
+            "Style": "Shadow",
+            "Surface color": "Surface",
+            "State": "Hovered"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_Building Blocks / Nav item/Default/False/Enabled": {
+      "variants": [
+        {
+          "key": "7a22d45e412ba5f5dee3c184992e3720573c5154",
+          "name": "MD_Building Blocks / Nav item/Default/False/Enabled",
+          "variantProperties": {},
+          "count": 45
+        }
+      ]
+    },
+    "MD_Filter chips": {
+      "variants": [
+        {
+          "key": "f43b2198189b08c7f479b9bac5b776615409962c",
+          "name": "Style=Outlined, User interaction=Out",
+          "variantProperties": {
+            "Style": "Outlined",
+            "User interaction": "Out"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_Dialog": {
+      "variants": [
+        {
+          "key": "d279dd6cf1f827616ea8c047c95db7b2b0b93c31",
+          "name": "Device=Desktop, Display=Basic",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Display": "Basic"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_Captcha": {
+      "variants": [
+        {
+          "key": "e1f8a188e4e72fe7dbebea5490e32419afa87782",
+          "name": "Context=Friendly Captcha, Component state=Default",
+          "variantProperties": {
+            "Context": "Friendly Captcha",
+            "Component state": "Default"
+          },
+          "count": 7
+        },
+        {
+          "key": "6460020247c7fc8a106f0d94542c49f4b396c54f",
+          "name": "Context=Friendly Captcha, Component state=Error",
+          "variantProperties": {
+            "Context": "Friendly Captcha",
+            "Component state": "Error"
+          },
+          "count": 6
+        },
+        {
+          "key": "a6e09ce24456fa319b607c3e90525809a67367b7",
+          "name": "Context=Friendly Captcha, Component state=Verified",
+          "variantProperties": {
+            "Context": "Friendly Captcha",
+            "Component state": "Verified"
+          },
+          "count": 4
+        },
+        {
+          "key": "a8c54d7b14d9638a64017647a362636d12b9f053",
+          "name": "Context=Friendly Captcha, Component state=Verifying",
+          "variantProperties": {
+            "Context": "Friendly Captcha",
+            "Component state": "Verifying"
+          },
+          "count": 4
+        },
+        {
+          "key": "711e4712258c2c9f7c6a32cdee41f294a9a0fba4",
+          "name": "Context=Friendly Captcha, Component state=Menu opened",
+          "variantProperties": {
+            "Context": "Friendly Captcha",
+            "Component state": "Menu opened"
+          },
+          "count": 4
+        },
+        {
+          "key": "adaca019da80ebfe847f0c944c6ba0c172d047ce",
+          "name": "Context=Friendly Captcha, Component state=Expired",
+          "variantProperties": {
+            "Context": "Friendly Captcha",
+            "Component state": "Expired"
+          },
+          "count": 4
+        },
+        {
+          "key": "17a7c519337ef9436d6574104a21c8837bd1e76d",
+          "name": "Context=Phase de production, Component state=Default",
+          "variantProperties": {
+            "Context": "Phase de production",
+            "Component state": "Default"
+          },
+          "count": 4
+        },
+        {
+          "key": "da79e81231755abcab742c2bd71e4633a4c67d10",
+          "name": "Context=Phase de production, Component state=Verified",
+          "variantProperties": {
+            "Context": "Phase de production",
+            "Component state": "Verified"
+          },
+          "count": 2
+        },
+        {
+          "key": "547bfd353301989d463a7c194bbad5bee1a5873e",
+          "name": "Context=Phase de production, Component state=Verifying",
+          "variantProperties": {
+            "Context": "Phase de production",
+            "Component state": "Verifying"
+          },
+          "count": 2
+        },
+        {
+          "key": "fae07859e4fc0700300ba83d66415e3da886f013",
+          "name": "Context=Phase de production, Component state=Expired",
+          "variantProperties": {
+            "Context": "Phase de production",
+            "Component state": "Expired"
+          },
+          "count": 2
+        },
+        {
+          "key": "633d1a18848b148d7cd74164140a6c7cdfaa084e",
+          "name": "Context=Phase de production, Component state=Error",
+          "variantProperties": {
+            "Context": "Phase de production",
+            "Component state": "Error"
+          },
+          "count": 2
+        }
+      ]
+    },
+    "MD_Checkbox label": {
+      "variants": [
+        {
+          "key": "92050d9647a76fe69a3d39ece0d329813895cf24",
+          "name": "Selected=False, User interaction=None, Component state=Enabled, Error system=False, Size=Normal",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "None",
+            "Component state": "Enabled",
+            "Error system": "False",
+            "Size": "Normal"
+          },
+          "count": 30
+        },
+        {
+          "key": "aa5ec05465a49fb1ac2ba9239578c77192055046",
+          "name": "Selected=True, User interaction=None, Component state=Enabled, Error system=False, Size=Normal",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "None",
+            "Component state": "Enabled",
+            "Error system": "False",
+            "Size": "Normal"
+          },
+          "count": 7
+        },
+        {
+          "key": "cf9b9280e057e063f12b85746c3b76fccaae5095",
+          "name": "Selected=False, User interaction=Hover, Component state=Enabled, Error system=False, Size=Normal",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "Hover",
+            "Component state": "Enabled",
+            "Error system": "False",
+            "Size": "Normal"
+          },
+          "count": 3
+        }
+      ]
+    },
+    "MD_List item OCP": {
+      "variants": [
+        {
+          "key": "cdb4473a06113f375dbbf3e6bc47f3711dc901ae",
+          "name": "Type=Activité réalisée, Mobile=No",
+          "variantProperties": {
+            "Type": "Activité réalisée",
+            "Mobile": "No"
+          },
+          "count": 40
+        }
+      ]
+    },
+    "MD_Menu": {
+      "variants": [
+        {
+          "key": "4746357dddca0a0a40a61c86f22243577b9238dc",
+          "name": "Context=CascadeSelect with icons on right",
+          "variantProperties": {
+            "Context": "CascadeSelect with icons on right"
+          },
+          "count": 29
+        },
+        {
+          "key": "1b4743b0d465fcd18cd764e2dfb491142f2e8c7a",
+          "name": "Context=CascadeSelect",
+          "variantProperties": {
+            "Context": "CascadeSelect"
+          },
+          "count": 10
+        }
+      ]
+    },
+    "MD_Filled Button/Normal/Filled": {
+      "variants": [
+        {
+          "key": "0174060c9cf8b2c49c6b6d9a022cae94df245f4a",
+          "name": "MD_Filled Button/Normal/Filled",
+          "variantProperties": {},
+          "count": 38
+        }
+      ]
+    },
+    "GE_Global Navigation": {
+      "variants": [
+        {
+          "key": "9d683e8663ce780fc1e5400753f25e294a90c800",
+          "name": "Component state=Opened, KOis Retracted=no, Context=Others, Display=2, Selected=Yes",
+          "variantProperties": {
+            "Component state": "Opened",
+            "KOis Retracted": "no",
+            "Context": "Others",
+            "Display": "2",
+            "Selected": "Yes"
+          },
+          "count": 13
+        },
+        {
+          "key": "c5e9aa7774d89a178e02b6db2cfd6883ba01b0a6",
+          "name": "Component state=NA, KOis Retracted=no, Context=Back to MonEDM, Display=NA, Selected=NA",
+          "variantProperties": {
+            "Component state": "NA",
+            "KOis Retracted": "no",
+            "Context": "Back to MonEDM",
+            "Display": "NA",
+            "Selected": "NA"
+          },
+          "count": 9
+        },
+        {
+          "key": "81aa214bbfef8c46508946a0ee5b030477e2a5d9",
+          "name": "Component state=NA, KOis Retracted=yes, Context=Back to MonEDM, Display=NA, Selected=NA",
+          "variantProperties": {
+            "Component state": "NA",
+            "KOis Retracted": "yes",
+            "Context": "Back to MonEDM",
+            "Display": "NA",
+            "Selected": "NA"
+          },
+          "count": 7
+        },
+        {
+          "key": "408a1a6e8897bf1b3d87060ccb0ed09e306831f6",
+          "name": "Component state=Closed, KOis Retracted=yes, Context=Others, Display=NA, Selected=No",
+          "variantProperties": {
+            "Component state": "Closed",
+            "KOis Retracted": "yes",
+            "Context": "Others",
+            "Display": "NA",
+            "Selected": "No"
+          },
+          "count": 3
+        },
+        {
+          "key": "47b5dcb99897faa743777d44363a2d15571a6ca4",
+          "name": "Component state=Closed, KOis Retracted=no, Context=Others, Display=NA, Selected=No",
+          "variantProperties": {
+            "Component state": "Closed",
+            "KOis Retracted": "no",
+            "Context": "Others",
+            "Display": "NA",
+            "Selected": "No"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_Highlight text box/Comments": {
+      "variants": [
+        {
+          "key": "94a3e17b614c81bd17e30e196a21efb0ecd66512",
+          "name": "GE_Highlight text box/Comments",
+          "variantProperties": {},
+          "count": 32
+        }
+      ]
+    },
+    "GE_Dialog Infos de connexion": {
+      "variants": [
+        {
+          "key": "70a79b78941876cc5838321260f43b62cd923f9e",
+          "name": "Account type=personnel",
+          "variantProperties": {
+            "Account type": "personnel"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_logo": {
+      "variants": [
+        {
+          "key": "2953296c7559e817fdfb0416f8229d3db5c2c98f",
+          "name": "Context=Cible externe",
+          "variantProperties": {
+            "Context": "Cible externe"
+          },
+          "count": 30
+        },
+        {
+          "key": "c0fff3ed29696a74cc96dc6890876297692d70fa",
+          "name": "Context=Interne",
+          "variantProperties": {
+            "Context": "Interne"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_Tab block": {
+      "variants": [
+        {
+          "key": "503382234f3fd1aed3313a2487de215bf8d7584b",
+          "name": "Selected=False, User interaction=None, Display=Secondary, Device=Desktop",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "None",
+            "Display": "Secondary",
+            "Device": "Desktop"
+          },
+          "count": 20
+        },
+        {
+          "key": "a4a6062bb89a99eb6a1ab0f4bb2ed46bbbf9f570",
+          "name": "Selected=False, User interaction=None, Display=Primary, Device=Desktop",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "None",
+            "Display": "Primary",
+            "Device": "Desktop"
+          },
+          "count": 5
+        },
+        {
+          "key": "065e9dc54b0a842345633c1a8f7bf58c5b4b894d",
+          "name": "Selected=True, User interaction=None, Display=Mobile, Device=Mobile",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "None",
+            "Display": "Mobile",
+            "Device": "Mobile"
+          },
+          "count": 3
+        },
+        {
+          "key": "2e4d153d2b8673c053498a973f9596e2294de6dd",
+          "name": "Selected=False, User interaction=None, Display=Mobile, Device=Mobile",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "None",
+            "Display": "Mobile",
+            "Device": "Mobile"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_header": {
+      "variants": [
+        {
+          "key": "9176b5ec0bec8633bf7ceebc54a5340dc85cbf45",
+          "name": "Device=Desktop, Context=Default",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Context": "Default"
+          },
+          "count": 14
+        },
+        {
+          "key": "b14315b26461e06cf3394099bcb07a298f35ab20",
+          "name": "Device=Mobile, Context=Default",
+          "variantProperties": {
+            "Device": "Mobile",
+            "Context": "Default"
+          },
+          "count": 12
+        },
+        {
+          "key": "5f216cf183fdf50ad19181521700af60bcd12cce",
+          "name": "Device=Desktop, Context=ge.ch large",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Context": "ge.ch large"
+          },
+          "count": 1
+        },
+        {
+          "key": "501e98753930a94ce7cf2f56e45a7a16f63a4d45",
+          "name": "Device=Desktop Medium, Context=Default",
+          "variantProperties": {
+            "Device": "Desktop Medium",
+            "Context": "Default"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_Carousel dot": {
+      "variants": [
+        {
+          "key": "d447de8db3b0adf81a59ce13b79b8b2eb406007d",
+          "name": "state=in pending",
+          "variantProperties": {
+            "state": "in pending"
+          },
+          "count": 20
+        },
+        {
+          "key": "1e2f2c80929b52b6786e9f0ae54a4cbc0e493f72",
+          "name": "state=In course",
+          "variantProperties": {
+            "state": "In course"
+          },
+          "count": 5
+        }
+      ]
+    },
+    "MD_Date pickers": {
+      "variants": [
+        {
+          "key": "2193710cd2399a83a9feb2e493409285f4c5fcbc",
+          "name": "Component state=In pending",
+          "variantProperties": {
+            "Component state": "In pending"
+          },
+          "count": 24
+        },
+        {
+          "key": "cf7d7492ada95e73fdec095f0ac77174f1efbbc1",
+          "name": "Component state=Calendar opened",
+          "variantProperties": {
+            "Component state": "Calendar opened"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_Radio": {
+      "variants": [
+        {
+          "key": "cf445d8f906b19beceecc3a763d917a6aeb553f2",
+          "name": "State=Default, Checked=False",
+          "variantProperties": {
+            "State": "Default",
+            "Checked": "False"
+          },
+          "count": 18
+        },
+        {
+          "key": "977022e8e733b7304b75974e9a058473d1a364d2",
+          "name": "State=Default, Checked=True",
+          "variantProperties": {
+            "State": "Default",
+            "Checked": "True"
+          },
+          "count": 3
+        }
+      ]
+    },
+    "GE_Tree item expandable": {
+      "variants": [
+        {
+          "key": "1ab0afefd91f092c9a7f43ce3d197c202b57c0e4",
+          "name": "Device=Default, Component state=Closed, has Subcontent=false",
+          "variantProperties": {
+            "Device": "Default",
+            "Component state": "Closed",
+            "has Subcontent": "false"
+          },
+          "count": 9
+        },
+        {
+          "key": "3570ec8853436a1d6bb08ce8a20bd19b9b687fc2",
+          "name": "Device=Mobile, Component state=Closed, has Subcontent=false",
+          "variantProperties": {
+            "Device": "Mobile",
+            "Component state": "Closed",
+            "has Subcontent": "false"
+          },
+          "count": 9
+        },
+        {
+          "key": "bbd35bb4d1a0b6c8cdfb0357443c1750471d8f0d",
+          "name": "Device=Default, Component state=Opened, has Subcontent=true",
+          "variantProperties": {
+            "Device": "Default",
+            "Component state": "Opened",
+            "has Subcontent": "true"
+          },
+          "count": 2
+        },
+        {
+          "key": "6f677a89f492e10c27f89908a75b8aedc16d2763",
+          "name": "Device=Default, Component state=Opened, has Subcontent=false",
+          "variantProperties": {
+            "Device": "Default",
+            "Component state": "Opened",
+            "has Subcontent": "false"
+          },
+          "count": 1
+        },
+        {
+          "key": "8790a7a3cf64002c4a3234f3c12946c21f5fdc9f",
+          "name": "Device=Mobile, Component state=Opened, has Subcontent=false",
+          "variantProperties": {
+            "Device": "Mobile",
+            "Component state": "Opened",
+            "has Subcontent": "false"
+          },
+          "count": 1
+        },
+        {
+          "key": "1886a5964a8baf7fb50b5f3b090ae854baebf844",
+          "name": "Device=Mobile, Component state=Opened, has Subcontent=true",
+          "variantProperties": {
+            "Device": "Mobile",
+            "Component state": "Opened",
+            "has Subcontent": "true"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_Container block": {
+      "variants": [
+        {
+          "key": "304a69316cc02c8b5c6d81510f675d2f3b88195e",
+          "name": "Style=White, Device=Desktop, Display=Icon + action + link",
+          "variantProperties": {
+            "Style": "White",
+            "Device": "Desktop",
+            "Display": "Icon + action + link"
+          },
+          "count": 14
+        },
+        {
+          "key": "daf7054bc381e42e16973d94b022b475b141392f",
+          "name": "Style=Blue, Device=Desktop, Display=Icon + action + link",
+          "variantProperties": {
+            "Style": "Blue",
+            "Device": "Desktop",
+            "Display": "Icon + action + link"
+          },
+          "count": 4
+        },
+        {
+          "key": "ddc08ece98df39fdf476389f9f9de926031f4fba",
+          "name": "Style=White, Device=Desktop, Display=Left right text",
+          "variantProperties": {
+            "Style": "White",
+            "Device": "Desktop",
+            "Display": "Left right text"
+          },
+          "count": 3
+        },
+        {
+          "key": "8490da3f3310ec451ce1938703973d99b5c076fb",
+          "name": "Style=White, Device=Mobile, Display=Icon + action + link",
+          "variantProperties": {
+            "Style": "White",
+            "Device": "Mobile",
+            "Display": "Icon + action + link"
+          },
+          "count": 2
+        }
+      ]
+    },
+    "MD_List item accordion": {
+      "variants": [
+        {
+          "key": "c91620b254c045544416907dd7a19d3ba1d0e8ce",
+          "name": "Component state=Closed",
+          "variantProperties": {
+            "Component state": "Closed"
+          },
+          "count": 19
+        },
+        {
+          "key": "98e461b91c815f174120136a3a60ff00293499dc",
+          "name": "Component state=Opened",
+          "variantProperties": {
+            "Component state": "Opened"
+          },
+          "count": 3
+        }
+      ]
+    },
+    "MD_Radio-button": {
+      "variants": [
+        {
+          "key": "86cf41dd4230255914499e41b8cb1d06111c9eb2",
+          "name": "Selected=False, User interaction=None, Component state=Enabled, Error system=False",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "None",
+            "Component state": "Enabled",
+            "Error system": "False"
+          },
+          "count": 7
+        },
+        {
+          "key": "ced5657fa0fac17022e97e697f6219deb6ae8e46",
+          "name": "Selected=True, User interaction=None, Component state=Enabled, Error system=False",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "None",
+            "Component state": "Enabled",
+            "Error system": "False"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_Switch": {
+      "variants": [
+        {
+          "key": "a9f1ecd3f1464b0c4cf1fd632d47ec2d1b2efbd0",
+          "name": "Selected=True, User interaction=None, Component state=Enabled, has Icon active=False, has Icon inactive=False",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "None",
+            "Component state": "Enabled",
+            "has Icon active": "False",
+            "has Icon inactive": "False"
+          },
+          "count": 1
+        },
+        {
+          "key": "e0e990797da3679030e89cdeb0c281aafff2a6a5",
+          "name": "Selected=True, User interaction=Hover, Component state=Default, has Icon active=False, has Icon inactive=False",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "Hover",
+            "Component state": "Default",
+            "has Icon active": "False",
+            "has Icon inactive": "False"
+          },
+          "count": 1
+        },
+        {
+          "key": "69360b10176ee53f0dc81c344ed333df2f3f3a1e",
+          "name": "Selected=True, User interaction=Focus, Component state=Default, has Icon active=False, has Icon inactive=False",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "Focus",
+            "Component state": "Default",
+            "has Icon active": "False",
+            "has Icon inactive": "False"
+          },
+          "count": 1
+        },
+        {
+          "key": "35729724d0c978f9023bf657141fc3b95c57e179",
+          "name": "Selected=True, User interaction=Pressed, Component state=Default, has Icon active=False, has Icon inactive=False",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "Pressed",
+            "Component state": "Default",
+            "has Icon active": "False",
+            "has Icon inactive": "False"
+          },
+          "count": 1
+        },
+        {
+          "key": "3e39119717f1ea826898a449f7e7b10e0d2f4fde",
+          "name": "Selected=True, User interaction=None, Component state=Disabled, has Icon active=False, has Icon inactive=False",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "None",
+            "Component state": "Disabled",
+            "has Icon active": "False",
+            "has Icon inactive": "False"
+          },
+          "count": 1
+        },
+        {
+          "key": "2e9499fec1dfa18ac8c91b6f93619bfbf9db73d6",
+          "name": "Selected=True, User interaction=None, Component state=Enabled, has Icon active=True, has Icon inactive=False",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "None",
+            "Component state": "Enabled",
+            "has Icon active": "True",
+            "has Icon inactive": "False"
+          },
+          "count": 1
+        },
+        {
+          "key": "42de7487c7fe8389c3073b438f2988880a37ee56",
+          "name": "Selected=True, User interaction=Hover, Component state=Default, has Icon active=True, has Icon inactive=False",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "Hover",
+            "Component state": "Default",
+            "has Icon active": "True",
+            "has Icon inactive": "False"
+          },
+          "count": 1
+        },
+        {
+          "key": "9955f8c00325368b0fa3fd6a14cc5490e49f533e",
+          "name": "Selected=True, User interaction=Focus, Component state=Default, has Icon active=True, has Icon inactive=False",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "Focus",
+            "Component state": "Default",
+            "has Icon active": "True",
+            "has Icon inactive": "False"
+          },
+          "count": 1
+        },
+        {
+          "key": "fb2e3a16745a3f6c168e65182cdcadeb87aec3f7",
+          "name": "Selected=True, User interaction=Pressed, Component state=Default, has Icon active=True, has Icon inactive=False",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "Pressed",
+            "Component state": "Default",
+            "has Icon active": "True",
+            "has Icon inactive": "False"
+          },
+          "count": 1
+        },
+        {
+          "key": "d5a34e4c6c6c18cc175519f0af87bbe595889e0e",
+          "name": "Selected=True, User interaction=None, Component state=Disabled, has Icon active=True, has Icon inactive=False",
+          "variantProperties": {
+            "Selected": "True",
+            "User interaction": "None",
+            "Component state": "Disabled",
+            "has Icon active": "True",
+            "has Icon inactive": "False"
+          },
+          "count": 1
+        },
+        {
+          "key": "da5874768bf7450654efe75c5ecaf03a94df6c0e",
+          "name": "Selected=False, User interaction=None, Component state=Enabled, has Icon active=False, has Icon inactive=False",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "None",
+            "Component state": "Enabled",
+            "has Icon active": "False",
+            "has Icon inactive": "False"
+          },
+          "count": 1
+        },
+        {
+          "key": "6cecce1380b13cc41c6419cec80a4aa68c2419ac",
+          "name": "Selected=False, User interaction=Hover, Component state=Default, has Icon active=False, has Icon inactive=False",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "Hover",
+            "Component state": "Default",
+            "has Icon active": "False",
+            "has Icon inactive": "False"
+          },
+          "count": 1
+        },
+        {
+          "key": "6e5c0e6ad8e223970debb7b37ba4e7905b92dc72",
+          "name": "Selected=False, User interaction=Focus, Component state=Default, has Icon active=False, has Icon inactive=False",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "Focus",
+            "Component state": "Default",
+            "has Icon active": "False",
+            "has Icon inactive": "False"
+          },
+          "count": 1
+        },
+        {
+          "key": "479aa3e22a80d0808fb5cb34400aa8395bfe2b1d",
+          "name": "Selected=False, User interaction=Pressed, Component state=Default, has Icon active=False, has Icon inactive=False",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "Pressed",
+            "Component state": "Default",
+            "has Icon active": "False",
+            "has Icon inactive": "False"
+          },
+          "count": 1
+        },
+        {
+          "key": "37c0bc7ab2f1d34b004bbd2c7a25fe80555b918a",
+          "name": "Selected=False, User interaction=None, Component state=Disabled, has Icon active=False, has Icon inactive=False",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "None",
+            "Component state": "Disabled",
+            "has Icon active": "False",
+            "has Icon inactive": "False"
+          },
+          "count": 1
+        },
+        {
+          "key": "e3a972ac32e8c8ab3a49b33a3d819f5ed0374ae8",
+          "name": "Selected=False, User interaction=None, Component state=Enabled, has Icon active=False, has Icon inactive=True",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "None",
+            "Component state": "Enabled",
+            "has Icon active": "False",
+            "has Icon inactive": "True"
+          },
+          "count": 1
+        },
+        {
+          "key": "f88025dc86e64da5d9cdc6658b7cde819d9f16f6",
+          "name": "Selected=False, User interaction=Hover, Component state=Default, has Icon active=False, has Icon inactive=True",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "Hover",
+            "Component state": "Default",
+            "has Icon active": "False",
+            "has Icon inactive": "True"
+          },
+          "count": 1
+        },
+        {
+          "key": "6903c43a80357f41b190f2c71ee532c106a8332d",
+          "name": "Selected=False, User interaction=Focus, Component state=Default, has Icon active=False, has Icon inactive=True",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "Focus",
+            "Component state": "Default",
+            "has Icon active": "False",
+            "has Icon inactive": "True"
+          },
+          "count": 1
+        },
+        {
+          "key": "83ccfbce6b7fc02fd4ed3d317c5bd2326aaf2cdf",
+          "name": "Selected=False, User interaction=Pressed, Component state=Default, has Icon active=False, has Icon inactive=True",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "Pressed",
+            "Component state": "Default",
+            "has Icon active": "False",
+            "has Icon inactive": "True"
+          },
+          "count": 1
+        },
+        {
+          "key": "78f9fb878f33ef3cba801d86b006b7d79e377675",
+          "name": "Selected=False, User interaction=None, Component state=Disabled, has Icon active=False, has Icon inactive=True",
+          "variantProperties": {
+            "Selected": "False",
+            "User interaction": "None",
+            "Component state": "Disabled",
+            "has Icon active": "False",
+            "has Icon inactive": "True"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_Progress indicator": {
+      "variants": [
+        {
+          "key": "14e966c3fe60a92fe27f2b7b45ad76dcc6282e3b",
+          "name": "Shape=linear, Progression=determinate",
+          "variantProperties": {
+            "Shape": "linear",
+            "Progression": "determinate"
+          },
+          "count": 13
+        },
+        {
+          "key": "6925bb0b4c8379402e27c85caadc3a03cf344fd0",
+          "name": "Shape=circular, Progression=indeterminate",
+          "variantProperties": {
+            "Shape": "circular",
+            "Progression": "indeterminate"
+          },
+          "count": 6
+        }
+      ]
+    },
+    "GE_Container block transverse": {
+      "variants": [
+        {
+          "key": "70eb1ff106a8494fd222f214819ff125f978a4af",
+          "name": "Device=Desktop, Context=Download",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Context": "Download"
+          },
+          "count": 12
+        },
+        {
+          "key": "06de1d1160bb4c2c79b1f7ed9ca71b74b0dd5377",
+          "name": "Device=Desktop, Context=Top list",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Context": "Top list"
+          },
+          "count": 4
+        }
+      ]
+    },
+    "MD_Image": {
+      "variants": [
+        {
+          "key": "946cf88a823fc7db7bdf7c2b7bd97de0c6007e9b",
+          "name": "Display=Leading avatar",
+          "variantProperties": {
+            "Display": "Leading avatar"
+          },
+          "count": 14
+        }
+      ]
+    },
+    "GE_Breadcrumb": {
+      "variants": [
+        {
+          "key": "de0489e517edab69bfcacb45ab2b01af44f7f4b0",
+          "name": "Device=Desktop, Display=False, State=Selected - False",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Display": "False",
+            "State": "Selected - False"
+          },
+          "count": 8
+        },
+        {
+          "key": "fd746f326690ae38e2c7e9775d350a8bb06177ef",
+          "name": "Device=Mobile, Display=False, State=Selected - False",
+          "variantProperties": {
+            "Device": "Mobile",
+            "Display": "False",
+            "State": "Selected - False"
+          },
+          "count": 3
+        },
+        {
+          "key": "7f1e17b4decc622e2ce6e15443fffcb7f40b1eb8",
+          "name": "Device=Desktop, Display=True, State=Selected - False",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Display": "True",
+            "State": "Selected - False"
+          },
+          "count": 1
+        },
+        {
+          "key": "c37a791c0bcd0963a1c7ee920581983d5f0d76b7",
+          "name": "Device=Desktop, Display=True, State=Selected- True",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Display": "True",
+            "State": "Selected- True"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_Navigation Drawer": {
+      "variants": [
+        {
+          "key": "b840599742f19bf141e098dcfffc13b320862445",
+          "name": "Context=Standard, Device=Desktop, State=Closed, Component state=Closed, Deprecated=false",
+          "variantProperties": {
+            "Context": "Standard",
+            "Device": "Desktop",
+            "State": "Closed",
+            "Component state": "Closed",
+            "Deprecated": "false"
+          },
+          "count": 5
+        },
+        {
+          "key": "ea45ebf77ab03e7cb275c99092e4a6dac44c3599",
+          "name": "Context=EspaceMonEDM, Device=Desktop, State=Open, Component state=Opened, Deprecated=false",
+          "variantProperties": {
+            "Context": "EspaceMonEDM",
+            "Device": "Desktop",
+            "State": "Open",
+            "Component state": "Opened",
+            "Deprecated": "false"
+          },
+          "count": 3
+        },
+        {
+          "key": "ec5ae009c2e11c2efa318769c079a1edb947110c",
+          "name": "Context=Standard, Device=Desktop, State=Open, Component state=Opened, Deprecated=false",
+          "variantProperties": {
+            "Context": "Standard",
+            "Device": "Desktop",
+            "State": "Open",
+            "Component state": "Opened",
+            "Deprecated": "false"
+          },
+          "count": 3
+        },
+        {
+          "key": "d0606f607aa517b217c498dd553a8433f20962b2",
+          "name": "Context=Standard, Device=Mobile, State=Open, Component state=Opened, Deprecated=false",
+          "variantProperties": {
+            "Context": "Standard",
+            "Device": "Mobile",
+            "State": "Open",
+            "Component state": "Opened",
+            "Deprecated": "false"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_Table Row": {
+      "variants": [
+        {
+          "key": "c118cb92284e8db3352cace2a3efa5ea591dcec3",
+          "name": "User interaction=Out, is Header row=No, is Striped row=No, is Thick=No",
+          "variantProperties": {
+            "User interaction": "Out",
+            "is Header row": "No",
+            "is Striped row": "No",
+            "is Thick": "No"
+          },
+          "count": 1
+        },
+        {
+          "key": "31937595ab74b48ba503a3e8d750756d435343bd",
+          "name": "User interaction=Hover, is Header row=No, is Striped row=No, is Thick=No",
+          "variantProperties": {
+            "User interaction": "Hover",
+            "is Header row": "No",
+            "is Striped row": "No",
+            "is Thick": "No"
+          },
+          "count": 1
+        },
+        {
+          "key": "b82cb564e183b76d5e90518c410073c238366635",
+          "name": "User interaction=Focus, is Header row=No, is Striped row=No, is Thick=No",
+          "variantProperties": {
+            "User interaction": "Focus",
+            "is Header row": "No",
+            "is Striped row": "No",
+            "is Thick": "No"
+          },
+          "count": 1
+        },
+        {
+          "key": "a007bcc9333418d1248a96e08aee1ad6750577df",
+          "name": "User interaction=Pressed, is Header row=No, is Striped row=No, is Thick=No",
+          "variantProperties": {
+            "User interaction": "Pressed",
+            "is Header row": "No",
+            "is Striped row": "No",
+            "is Thick": "No"
+          },
+          "count": 1
+        },
+        {
+          "key": "2b5d9ab597fa4454d753739e72f06aac872abf58",
+          "name": "User interaction=Out, is Header row=No, is Striped row=Yes, is Thick=No",
+          "variantProperties": {
+            "User interaction": "Out",
+            "is Header row": "No",
+            "is Striped row": "Yes",
+            "is Thick": "No"
+          },
+          "count": 1
+        },
+        {
+          "key": "5e8668303fee5260983ad3bea44951ce5a70ba91",
+          "name": "User interaction=Hover, is Header row=No, is Striped row=Yes, is Thick=No",
+          "variantProperties": {
+            "User interaction": "Hover",
+            "is Header row": "No",
+            "is Striped row": "Yes",
+            "is Thick": "No"
+          },
+          "count": 1
+        },
+        {
+          "key": "93844e17e8d201efec32ebb5d14dc3b8dbcf669b",
+          "name": "User interaction=Focus, is Header row=No, is Striped row=Yes, is Thick=No",
+          "variantProperties": {
+            "User interaction": "Focus",
+            "is Header row": "No",
+            "is Striped row": "Yes",
+            "is Thick": "No"
+          },
+          "count": 1
+        },
+        {
+          "key": "3a4381eaacfc64bc9c67905f590816ee376de55d",
+          "name": "User interaction=Pressed, is Header row=No, is Striped row=Yes, is Thick=No",
+          "variantProperties": {
+            "User interaction": "Pressed",
+            "is Header row": "No",
+            "is Striped row": "Yes",
+            "is Thick": "No"
+          },
+          "count": 1
+        },
+        {
+          "key": "e76ffeb2dde47b83e8b04910fb6f68807c4a5964",
+          "name": "User interaction=Out, is Header row=Yes, is Striped row=No, is Thick=No",
+          "variantProperties": {
+            "User interaction": "Out",
+            "is Header row": "Yes",
+            "is Striped row": "No",
+            "is Thick": "No"
+          },
+          "count": 1
+        },
+        {
+          "key": "de153631cef3e6dbe3902fc79d0630d18a6a1a4b",
+          "name": "User interaction=Hover, is Header row=Yes, is Striped row=No, is Thick=No",
+          "variantProperties": {
+            "User interaction": "Hover",
+            "is Header row": "Yes",
+            "is Striped row": "No",
+            "is Thick": "No"
+          },
+          "count": 1
+        },
+        {
+          "key": "9206758ed66e16165004277785764583bb7e4447",
+          "name": "User interaction=Focus, is Header row=Yes, is Striped row=No, is Thick=No",
+          "variantProperties": {
+            "User interaction": "Focus",
+            "is Header row": "Yes",
+            "is Striped row": "No",
+            "is Thick": "No"
+          },
+          "count": 1
+        },
+        {
+          "key": "c95ae9e99105890c9290491a46a6209c0eb50ded",
+          "name": "User interaction=Pressed, is Header row=Yes, is Striped row=No, is Thick=No",
+          "variantProperties": {
+            "User interaction": "Pressed",
+            "is Header row": "Yes",
+            "is Striped row": "No",
+            "is Thick": "No"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_Stacked card": {
+      "variants": [
+        {
+          "key": "8afb841550dd0ecaed15e915ff5ca21ddb6c4a2b",
+          "name": "Device=Default, Orientation=Vertical, Context=Full customizable",
+          "variantProperties": {
+            "Device": "Default",
+            "Orientation": "Vertical",
+            "Context": "Full customizable"
+          },
+          "count": 11
+        }
+      ]
+    },
+    "GE_Tree item": {
+      "variants": [
+        {
+          "key": "cc8915e2dc4a7989d58f6d696a082c9513d964fa",
+          "name": "State=Expand closed, Device=Default",
+          "variantProperties": {
+            "State": "Expand closed",
+            "Device": "Default"
+          },
+          "count": 9
+        },
+        {
+          "key": "1741f040e517e772cb968da40d4e6d44f7d5500a",
+          "name": "State=Expand opened, Device=Default",
+          "variantProperties": {
+            "State": "Expand opened",
+            "Device": "Default"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_upload_file": {
+      "variants": [
+        {
+          "key": "4ca298d089a5d30d669495759e9d90089905dd9a",
+          "name": "Context=Browse+DragDrop",
+          "variantProperties": {
+            "Context": "Browse+DragDrop"
+          },
+          "count": 4
+        },
+        {
+          "key": "1977dad7eb112120052eb98e75a3474845b7688f",
+          "name": "Context=Browse only",
+          "variantProperties": {
+            "Context": "Browse only"
+          },
+          "count": 3
+        },
+        {
+          "key": "c05a4fab3477434e2dabce4a5ce4f86e9d15c8b8",
+          "name": "Context=DragDrop only",
+          "variantProperties": {
+            "Context": "DragDrop only"
+          },
+          "count": 3
+        }
+      ]
+    },
+    "MD_Cascadeselect": {
+      "variants": [
+        {
+          "key": "1d75afc606760555857974ffa2460257d354be25",
+          "name": "User interaction=Focus, Component state=Enabled empty, Error system=False, has Editable=False, has Menu opened=True, has Selection=False",
+          "variantProperties": {
+            "User interaction": "Focus",
+            "Component state": "Enabled empty",
+            "Error system": "False",
+            "has Editable": "False",
+            "has Menu opened": "True",
+            "has Selection": "False"
+          },
+          "count": 4
+        },
+        {
+          "key": "7cafd10e43df606bef2a85e06ec697cfaefae63b",
+          "name": "User interaction=None, Component state=Enabled empty, Error system=False, has Editable=False, has Menu opened=False, has Selection=False",
+          "variantProperties": {
+            "User interaction": "None",
+            "Component state": "Enabled empty",
+            "Error system": "False",
+            "has Editable": "False",
+            "has Menu opened": "False",
+            "has Selection": "False"
+          },
+          "count": 3
+        },
+        {
+          "key": "bc82174ae8bff795e688b5eaba49feeda53925b2",
+          "name": "User interaction=Focus, Component state=Enabled filled, Error system=False, has Editable=False, has Menu opened=True, has Selection=True",
+          "variantProperties": {
+            "User interaction": "Focus",
+            "Component state": "Enabled filled",
+            "Error system": "False",
+            "has Editable": "False",
+            "has Menu opened": "True",
+            "has Selection": "True"
+          },
+          "count": 1
+        },
+        {
+          "key": "71facc30b32d27384c3d2758ddef233a9130b25e",
+          "name": "User interaction=Focus, Component state=Enabled empty, Error system=False, has Editable=False, has Menu opened=False, has Selection=False",
+          "variantProperties": {
+            "User interaction": "Focus",
+            "Component state": "Enabled empty",
+            "Error system": "False",
+            "has Editable": "False",
+            "has Menu opened": "False",
+            "has Selection": "False"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_InputSearch": {
+      "variants": [
+        {
+          "key": "1d3ba366164bc31c4ec6cc82013cf8addd7c9596",
+          "name": "Device=Default, User interaction=None, Component state=Enabled empty, Error system=False",
+          "variantProperties": {
+            "Device": "Default",
+            "User interaction": "None",
+            "Component state": "Enabled empty",
+            "Error system": "False"
+          },
+          "count": 5
+        },
+        {
+          "key": "bdd0ee11d9251acb8da852dc774accf6ab098abe",
+          "name": "Device=Mobile, User interaction=None, Component state=Enabled empty, Error system=False",
+          "variantProperties": {
+            "Device": "Mobile",
+            "User interaction": "None",
+            "Component state": "Enabled empty",
+            "Error system": "False"
+          },
+          "count": 3
+        }
+      ]
+    },
+    "MD_Menu List Item/Selected/True/false/False": {
+      "variants": [
+        {
+          "key": "bfa4c8cc89d623e3589fa7f47a631bedd964c69e",
+          "name": "MD_Menu List Item/Selected/True/false/False",
+          "variantProperties": {},
+          "count": 8
+        }
+      ]
+    },
+    "GE_Doughnut": {
+      "variants": [
+        {
+          "key": "5632a59f53e431ba7509b6e30af273e47fb206a2",
+          "name": "GE_Doughnut",
+          "variantProperties": {},
+          "count": 8
+        }
+      ]
+    },
+    "MD_Building Blocks / Nav item/Default/True/Focused": {
+      "variants": [
+        {
+          "key": "0d6b2f56aa150a97eb25b59065f9294eef81873b",
+          "name": "MD_Building Blocks / Nav item/Default/True/Focused",
+          "variantProperties": {},
+          "count": 8
+        }
+      ]
+    },
+    "GE_Postal Case": {
+      "variants": [
+        {
+          "key": "188423780d006d9869e77c1047644213a7c5a04c",
+          "name": "Component state=Disabled empty",
+          "variantProperties": {
+            "Component state": "Disabled empty"
+          },
+          "count": 7
+        }
+      ]
+    },
+    "MD_Stacked card - Card info": {
+      "variants": [
+        {
+          "key": "3ce5537ed5a4af729018cbb1dd977359b2cf338d",
+          "name": "User interaction=Out",
+          "variantProperties": {
+            "User interaction": "Out"
+          },
+          "count": 6
+        },
+        {
+          "key": "e46959d965ff7de48cb560813bb6eca625e827ec",
+          "name": "User interaction=Hover",
+          "variantProperties": {
+            "User interaction": "Hover"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_Stacked card_info": {
+      "variants": [
+        {
+          "key": "20bfd7f4ef41b210bd461590d7d0ca25e698b114",
+          "name": "Alert state=Info",
+          "variantProperties": {
+            "Alert state": "Info"
+          },
+          "count": 6
+        }
+      ]
+    },
+    "GE_Footer": {
+      "variants": [
+        {
+          "key": "a57fda44505713a7a532999cc38ccfe682c6578e",
+          "name": "Device=Desktop, Display=Centred (margin around footer)",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Display": "Centred (margin around footer)"
+          },
+          "count": 2
+        },
+        {
+          "key": "5153bce192a6b816e97428ca1c429d72f84920ef",
+          "name": "Device=Mobile, Display=Full page (no margin around footer)",
+          "variantProperties": {
+            "Device": "Mobile",
+            "Display": "Full page (no margin around footer)"
+          },
+          "count": 2
+        },
+        {
+          "key": "b999cdf66e5127fc7ee4dab0d065b08191e9cc56",
+          "name": "Device=Desktop, Display=Full page (no margin around footer)",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Display": "Full page (no margin around footer)"
+          },
+          "count": 2
+        }
+      ]
+    },
+    "GE_Stepper": {
+      "variants": [
+        {
+          "key": "87ba38883d7da035e47c167ece1b0fd1255d123e",
+          "name": "Device=Desktop, Orientation=FullVertical (recommandé), Number of steps=3",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Orientation": "FullVertical (recommandé)",
+            "Number of steps": "3"
+          },
+          "count": 1
+        },
+        {
+          "key": "fd987487b28f73ffe722dfc29e6d8e615c19650c",
+          "name": "Device=Mobile, Orientation=Vertical, Number of steps=3",
+          "variantProperties": {
+            "Device": "Mobile",
+            "Orientation": "Vertical",
+            "Number of steps": "3"
+          },
+          "count": 1
+        },
+        {
+          "key": "0a047aff73e5ffdc1ff1bcc61a0e2e8df129e16f",
+          "name": "Device=Desktop, Orientation=Horizontal, Number of steps=2",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Orientation": "Horizontal",
+            "Number of steps": "2"
+          },
+          "count": 1
+        },
+        {
+          "key": "be8573fa83fddd5c4626f372ee462f14af157fa9",
+          "name": "Device=Desktop, Orientation=Vertical, Number of steps=3",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Orientation": "Vertical",
+            "Number of steps": "3"
+          },
+          "count": 1
+        },
+        {
+          "key": "5c88a3f2c8370840c47e9aea4d1a0f481a02aa05",
+          "name": "Device=Tablet, Orientation=Vertical, Number of steps=3",
+          "variantProperties": {
+            "Device": "Tablet",
+            "Orientation": "Vertical",
+            "Number of steps": "3"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_Container Block AFC": {
+      "variants": [
+        {
+          "key": "ba8c1cac3ccc4759f209ccd3047727661fd93476",
+          "name": "Fonction=Liste démarche, Open=N/A, Horizontal=Yes",
+          "variantProperties": {
+            "Fonction": "Liste démarche",
+            "Open": "N/A",
+            "Horizontal": "Yes"
+          },
+          "count": 5
+        }
+      ]
+    },
+    "MD_Building Blocks/Nav item small/True/Enabled/False/None/True": {
+      "variants": [
+        {
+          "key": "12d0d5a76a657b3e658c0b8356344667efc8b3a8",
+          "name": "MD_Building Blocks/Nav item small/True/Enabled/False/None/True",
+          "variantProperties": {},
+          "count": 5
+        }
+      ]
+    },
+    "GE_Container accordion": {
+      "variants": [
+        {
+          "key": "8e5ae05e8251f104fd854a54ffc9154fd787a06b",
+          "name": "GE_Container accordion",
+          "variantProperties": {},
+          "count": 4
+        }
+      ]
+    },
+    "GE_Dialog_Cookies": {
+      "variants": [
+        {
+          "key": "6b8ac1f7797aa214c8b895c44018216ae76d1625",
+          "name": "Device=Desktop",
+          "variantProperties": {
+            "Device": "Desktop"
+          },
+          "count": 2
+        },
+        {
+          "key": "527b7fbf734540d524e26af8cfe5b4f1eb70ce65",
+          "name": "Device=Mobile",
+          "variantProperties": {
+            "Device": "Mobile"
+          },
+          "count": 2
+        }
+      ]
+    },
+    "MD_Navigation Drawer/Espace/Open/Desktop/Yes": {
+      "variants": [
+        {
+          "key": "9e405d18e5e713582a1ee9d4dc7a821f204e5e75",
+          "name": "MD_Navigation Drawer/Espace/Open/Desktop/Yes",
+          "variantProperties": {},
+          "count": 4
+        }
+      ]
+    },
+    "GE_Pagination": {
+      "variants": [
+        {
+          "key": "598c61260d447c8155293cacb92e64a807d3636c",
+          "name": "Version=Desktop, Type=Pagintion",
+          "variantProperties": {
+            "Version": "Desktop",
+            "Type": "Pagintion"
+          },
+          "count": 4
+        }
+      ]
+    },
+    "MD_Plain Tooltip": {
+      "variants": [
+        {
+          "key": "1984ea01b291734e0fe5a6c575562d0eb4d37985",
+          "name": "MD_Plain Tooltip",
+          "variantProperties": {},
+          "count": 4
+        }
+      ]
+    },
+    "GE_EnsembleDeFiltres": {
+      "variants": [
+        {
+          "key": "c65aa7b9de44708b8b047515bb1b7e51e0368ec5",
+          "name": "Display=Cas 1, Device=Desktop",
+          "variantProperties": {
+            "Display": "Cas 1",
+            "Device": "Desktop"
+          },
+          "count": 2
+        },
+        {
+          "key": "4e7f5213d747ed1201341d67334750ad079fa694",
+          "name": "Display=Cas 1, Device=Mobile",
+          "variantProperties": {
+            "Display": "Cas 1",
+            "Device": "Mobile"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_InputSearch": {
+      "variants": [
+        {
+          "key": "a22dcc6d467c82e970da3ae3589c059dd3b8d063",
+          "name": "Left=False, Right=True, Second Left=False, Second Right=False, State=Default",
+          "variantProperties": {
+            "Left": "False",
+            "Right": "True",
+            "Second Left": "False",
+            "Second Right": "False",
+            "State": "Default"
+          },
+          "count": 3
+        }
+      ]
+    },
+    "GE_Inputtext-content": {
+      "variants": [
+        {
+          "key": "e0c2bc26bbce945b2de088a0caa8bcca3d627a04",
+          "name": "Text Config=Placeholder, Multiline=False",
+          "variantProperties": {
+            "Text Config": "Placeholder",
+            "Multiline": "False"
+          },
+          "count": 3
+        }
+      ]
+    },
+    "GE_Language selector": {
+      "variants": [
+        {
+          "key": "2af05d6e26058952e3b4d97c96511e84a273908c",
+          "name": "Display=Horizontal, Component state=Default",
+          "variantProperties": {
+            "Display": "Horizontal",
+            "Component state": "Default"
+          },
+          "count": 1
+        },
+        {
+          "key": "c110dd23835031ee4c3c4315a5a75f2d80e90cff",
+          "name": "Display=Select, Component state=Default",
+          "variantProperties": {
+            "Display": "Select",
+            "Component state": "Default"
+          },
+          "count": 1
+        },
+        {
+          "key": "a1d3cebec25ddf2502a05ade92d2fb236c0f626f",
+          "name": "Display=Select, Component state=Opened",
+          "variantProperties": {
+            "Display": "Select",
+            "Component state": "Opened"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_Stacked card - key number": {
+      "variants": [
+        {
+          "key": "c9ea1b6c32cf33416a0360f2debc0d61da8a921b",
+          "name": "Context=App Back, User interaction=Out",
+          "variantProperties": {
+            "Context": "App Back",
+            "User interaction": "Out"
+          },
+          "count": 3
+        }
+      ]
+    },
+    "MD_Tabs": {
+      "variants": [
+        {
+          "key": "791c801189ad3509c6f8d78b42ac193d360db350",
+          "name": "Device=desktop, Display=Secondary",
+          "variantProperties": {
+            "Device": "desktop",
+            "Display": "Secondary"
+          },
+          "count": 3
+        }
+      ]
+    },
+    "MD_Rich Tooltip": {
+      "variants": [
+        {
+          "key": "f809f9dd713a543526095e62df51b2361a503757",
+          "name": "MD_Rich Tooltip",
+          "variantProperties": {},
+          "count": 2
+        }
+      ]
+    },
+    "GE_Results per page": {
+      "variants": [
+        {
+          "key": "d87c3ea700348115c8a65c46508bde1b7b58a74a",
+          "name": "GE_Results per page",
+          "variantProperties": {},
+          "count": 2
+        }
+      ]
+    },
+    "GE_Highlight text box": {
+      "variants": [
+        {
+          "key": "0e2a3dd0685e274139855f1fda42f82971d8477c",
+          "name": "Display=Comments",
+          "variantProperties": {
+            "Display": "Comments"
+          },
+          "count": 2
+        }
+      ]
+    },
+    "MD_Card_background/Outline/Low": {
+      "variants": [
+        {
+          "key": "a97969e9c3e4c36f227610093ac33ab5c2918ff3",
+          "name": "MD_Card_background/Outline/Low",
+          "variantProperties": {},
+          "count": 2
+        }
+      ]
+    },
+    "GE_Container block/White/Desktop/Icon + action + link": {
+      "variants": [
+        {
+          "key": "ef662000aa71dc1156bfa3c75565c0e6c842231e",
+          "name": "GE_Container block/White/Desktop/Icon + action + link",
+          "variantProperties": {},
+          "count": 2
+        }
+      ]
+    },
+    "MD_Horizontal card": {
+      "variants": [
+        {
+          "key": "93897f0fc077b089c98cc233d2f198835023be94",
+          "name": "KOProperty 1=Default",
+          "variantProperties": {
+            "KOProperty 1": "Default"
+          },
+          "count": 2
+        }
+      ]
+    },
+    "MD_Filled Button/Loading/Filled": {
+      "variants": [
+        {
+          "key": "6bb89becd4161031feee79abd607eeb073767df0",
+          "name": "MD_Filled Button/Loading/Filled",
+          "variantProperties": {},
+          "count": 2
+        }
+      ]
+    },
+    "MD_Outlined Button/Loading": {
+      "variants": [
+        {
+          "key": "2da0a6a6e02762fff210651e9ea319824ee0bf4d",
+          "name": "MD_Outlined Button/Loading",
+          "variantProperties": {},
+          "count": 2
+        }
+      ]
+    },
+    "GE_Accordion": {
+      "variants": [
+        {
+          "key": "67dbc7afac58a1ae768459e29a2ab95436029f81",
+          "name": "GE_Accordion",
+          "variantProperties": {},
+          "count": 1
+        }
+      ]
+    },
+    "GE_Carousel": {
+      "variants": [
+        {
+          "key": "78506cae0ffe4d03305f544612692f47d3fa7485",
+          "name": "Media type=Image, User interaction=Out",
+          "variantProperties": {
+            "Media type": "Image",
+            "User interaction": "Out"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_Geo Address": {
+      "variants": [
+        {
+          "key": "7cc0b453d306f0a81f821efa2393aab6b0ed7517",
+          "name": "Current step=1, has Validation=True",
+          "variantProperties": {
+            "Current step": "1",
+            "has Validation": "True"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_Error-content": {
+      "variants": [
+        {
+          "key": "cd600dbd0134c50517b1eac0325bb078930cbf83",
+          "name": "Device=Desktop, Context=Default, Error=404",
+          "variantProperties": {
+            "Device": "Desktop",
+            "Context": "Default",
+            "Error": "404"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_searchPanel": {
+      "variants": [
+        {
+          "key": "c70d4393d61145cc25c6526229f4b35afaf1564e",
+          "name": "Device=Mobile, Component state=Opened, Orientation=Vertical",
+          "variantProperties": {
+            "Device": "Mobile",
+            "Component state": "Opened",
+            "Orientation": "Vertical"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_Snackbar": {
+      "variants": [
+        {
+          "key": "80499c6844e292ace156e52c47ce04e4bb57ad76",
+          "name": "Display=Text & action, Size=Two lines, has Close button=True",
+          "variantProperties": {
+            "Display": "Text & action",
+            "Size": "Two lines",
+            "has Close button": "True"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "MD_Building Blocks/Nav item small/False/Enabled/False/None/True": {
+      "variants": [
+        {
+          "key": "8a144961eab9a341eb539380007174f83f38357b",
+          "name": "MD_Building Blocks/Nav item small/False/Enabled/False/None/True",
+          "variantProperties": {},
+          "count": 1
+        }
+      ]
+    },
+    "MD_Building Blocks/Nav item small/False/Hovered/False/None/True": {
+      "variants": [
+        {
+          "key": "2ece38ad3dc77117df0243cce6cf29ec3e03518f",
+          "name": "MD_Building Blocks/Nav item small/False/Hovered/False/None/True",
+          "variantProperties": {},
+          "count": 1
+        }
+      ]
+    },
+    "MD_Building Blocks/Nav dropdown": {
+      "variants": [
+        {
+          "key": "9664208beb9086817f5c56d3cdda31d9db81396b",
+          "name": "Number of submenus=4, Selected=Yes, Component state=Close",
+          "variantProperties": {
+            "Number of submenus": "4",
+            "Selected": "Yes",
+            "Component state": "Close"
+          },
+          "count": 1
+        }
+      ]
+    },
+    "GE_footer": {
+      "variants": [
+        {
+          "key": "5139ea61dfe982f91a9eacd85a41b7a54ee77364",
+          "name": "GE_footer",
+          "variantProperties": {},
+          "count": 1
+        }
+      ]
+    },
+    "GE_FiltersPanel": {
+      "variants": [
+        {
+          "key": "a6c768c54cb0b6ee972599a135ae63f69672ec55",
+          "name": "is Open=Component state - Opened, KOComponent state=Default, Device=Desktop",
+          "variantProperties": {
+            "is Open": "Component state - Opened",
+            "KOComponent state": "Default",
+            "Device": "Desktop"
+          },
+          "count": 1
+        }
+      ]
+    }
+  }
+}
